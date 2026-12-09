@@ -1,17 +1,25 @@
-# trip_planner
+# Meal Planner
 
-A new Flutter project.
+A Flutter app for planning meals: search recipes from TheMealDB and keep your own meal plan.
 
-## Getting Started
+## What it does
+- Search recipes (with a delay while typing) and open a recipe
+- Add a recipe to your plan with a day, meal type and servings
+- See and delete planned meals
+- Sign in (fake), sign out, dark mode
 
-This project is a starting point for a Flutter application.
+## Run it
+- With internet: `flutter run`
+- Without internet, on test data: `flutter run --dart-define=USE_FAKES=true`
+- Tests: `flutter test`
 
-A few resources to get you started if this is your first Flutter project:
+## Release
+Download the APK from the [Releases](../../releases) page.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Team
+| Name | Area |
+|---|---|
+| Dias | Everything (solo project) |
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Decisions
+See [docs/decisions.md](docs/decisions.md).
